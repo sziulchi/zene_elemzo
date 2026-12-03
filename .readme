@@ -1,0 +1,2 @@
+python -m pip install librosa numpy pandas scikit-learn matplotlib - lokális futtatáshoz szükséges csomagok
+a data - az adatbázis az .zip fájlként a teams-en github link mellett töltjüll fel (a test mappát is a 4 teszt zenével)
